@@ -13,7 +13,23 @@ Voordat ik begonnen was met programmeren heb ik wat code conventions voor mezelf
 * Geen imports gebruiken.
 * Vermijden van het specificeren van eenheden voor nulwaarden, bijv. margin: 0; in plaats van margin: 0px;.
 ### JS
-* Het gebruikt API
-1. GET
-2.  Post
-3. pach
+* Gebruik const en let in plaats van var.
+* Vermijd inline CSS in JavaScript.
+* Cache elementen in variabelen.
+
+
+## MosCow
+Door eisen en wensen van een ‘label’ te voorzien, ontstaat een snelle eerste prioritering, die vervolgens kunnen worden gedetailleerd.
+
+### Must have
+Canvas met API data en een foto
+UI Stack (empty state, loading state, error state)
+### Should have
+Een werkend formulier voor het toevoegen van smartzones.
+Smartzones kunnen sorteren bij name ,stad of id.
+### Could have
+button om te delete 
+
+### Want to have
+* Animatie voor de loading state.
+* Animatie voor de Empty state
