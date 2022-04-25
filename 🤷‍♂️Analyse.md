@@ -5,7 +5,7 @@ Eerst had ik de website van Coding the curbs.
 * toegankelijkheid
 * betrouwbaar
 * serieus
-* Visuele uileggen
+* Visuele uiteggen
 * function's
 2. dan heb ik idee wat ik ga bouwen
 
