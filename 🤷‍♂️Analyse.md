@@ -1,5 +1,5 @@
 ## Voorbereiden analyseren 
-Eerst had ik de website van Coding the curbs.
+Eerst had ik de website van Coding the curbs bekeken en goed analyseren.
 ## briefing goed begrijpen
 1. ik heb goed begrepen  wat opdrachtgever wilt bijvoorbeeld:
 * toegankelijkheid
